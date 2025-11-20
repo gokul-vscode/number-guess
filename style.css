@@ -1,0 +1,219 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+body {
+    background: linear-gradient(135deg, #141e30, #243b55);
+    color: #fff;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+/* Header */
+header {
+    text-align: center;
+    padding: 40px 20px;
+}
+
+h1 {
+    font-size: 3rem;
+    margin-bottom: 8px;
+}
+.fa-arrow-down-1-9{
+    margin-top: 20px;
+    font-size: 35px;
+    color: yellow;
+}
+.subtitle {
+    opacity: 0.8;
+    font-size: 1.1rem;
+}
+
+/* Game Box */
+.game-container {
+    width: 95%;
+    max-width: 550px;
+    padding: 35px;
+    margin: auto;
+    margin-bottom: 40px;
+    background: rgba(255, 255, 255, 0.12);
+    border-radius: 20px;
+    backdrop-filter: blur(12px);
+    box-shadow: 0 0 40px rgba(0,0,0,0.3);
+    animation: fadeIn 1s ease;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: scale(0.9);}
+    to { opacity: 1; transform: scale(1);}
+}
+
+/* Difficulty box */
+.difficulty-box {
+    margin-bottom: 20px;
+}
+
+select, input {
+    width: 100%;
+    padding: 12px;
+    margin: 12px 0;
+    border-radius: 12px;
+    border: none;
+    outline: none;
+    font-size: 1rem;
+}
+
+button {
+    width: 100%;
+    padding: 14px;
+    margin-top: 10px;
+    border: none;
+    border-radius: 12px;
+    font-size: 1.1rem;
+    cursor: pointer;
+    background: rgb(255, 1, 79);
+    color: #fff;
+    transition: 0.3s;
+}
+
+button:hover {
+    transform: translateY(-3px) scale(1.02);
+    background: rgb(255, 50, 110);
+}
+
+.btn-row {
+    display: flex;
+    gap: 10px;
+}
+
+.stats {
+    margin: 15px 0;
+    font-size: 1.1rem;
+}
+
+#message {
+    font-size: 1.2rem;
+    margin-top: 15px;
+    font-weight: 600;
+}
+
+.restart {
+    background: #008cff;
+}
+
+/* Hidden Utility */
+.hidden {
+    display: none;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 15px;
+    opacity: 0.7;
+}
+
+
+
+/* -----------------------------------------
+   📱 Mobile Devices (max-width: 480px)
+------------------------------------------ */
+@media (max-width: 480px) {
+    h1 {
+        font-size: 2rem;
+    }
+
+    .subtitle {
+        font-size: 0.9rem;
+    }
+
+    .game-container {
+        padding: 20px;
+        max-width: 90%;
+    }
+
+    select, input {
+        padding: 10px;
+        font-size: 0.9rem;
+    }
+
+    button {
+        padding: 12px;
+        font-size: 1rem;
+    }
+
+    .stats {
+        font-size: 1rem;
+    }
+
+    #message {
+        font-size: 1rem;
+    }
+}
+
+
+/* -----------------------------------------
+   📱 Tablets (481px – 768px)
+------------------------------------------ */
+@media (min-width: 481px) and (max-width: 768px) {
+    h1 {
+        font-size: 2.4rem;
+    }
+
+    .game-container {
+        max-width: 450px;
+        padding: 28px;
+    }
+
+    select, input {
+        font-size: 1rem;
+    }
+
+    button {
+        font-size: 1.05rem;
+    }
+
+    #message {
+        font-size: 1.15rem;
+    }
+}
+
+
+/* -----------------------------------------
+   💻 Small Laptops (769px – 1024px)
+------------------------------------------ */
+@media (min-width: 769px) and (max-width: 1024px) {
+    h1 {
+        font-size: 2.8rem;
+    }
+
+    .game-container {
+        max-width: 500px;
+    }
+
+    .stats {
+        font-size: 1.1rem;
+    }
+}
+
+
+/* -----------------------------------------
+   🖥️ Large Screens (1025px+)
+------------------------------------------ */
+@media (min-width: 1025px) {
+    .game-container {
+        max-width: 550px;
+    }
+
+    h1 {
+        font-size: 3rem;
+    }
+
+    .stats {
+        font-size: 1.15rem;
+    }
+}

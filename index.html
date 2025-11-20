@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Guess The Number - Advanced</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+</head>
+
+<body>
+    <header>
+        <h1> Guess The Number</h1>
+        <p class="subtitle">Challenge yourself and beat the game!</p>
+        <i class="fa-solid fa-arrow-down-1-9"></i>
+    </header>
+
+    <main>
+        <section class="game-container">
+
+            <!-- Difficulty Selection -->
+            <div class="difficulty-box">
+                <label for="difficulty">Select Difficulty:</label>
+                <select id="difficulty">
+                    <option value="easy">Easy (10 chances)</option>
+                    <option value="medium">Medium (7 chances)</option>
+                    <option value="hard">Hard (5 chances)</option>
+                </select>
+                <button id="startBtn">Start Game</button>
+            </div>
+
+            <!-- Game Section -->
+            <div id="gameArea" class="hidden">
+                <h2>
+                    Guess a number between <span id="minRange">1</span> and 
+                    <span id="maxRange">100</span>
+                </h2>
+
+                <div class="stats">
+                    <p><i class="fa-solid fa-clock"></i> Time Left: <span id="timer">30</span>s</p>
+                    <p><i class="fa-solid fa-dice"></i> Chances Left: <span id="chances">0</span></p>
+                    <p><i class="fa-solid fa-star"></i> Score: <span id="score">0</span></p>
+                </div>
+
+                <input type="number" id="userInput" placeholder="Enter your guess..." />
+                
+                <div class="btn-row">
+                    <button id="checkBtn">Check Guess</button>
+                    <button id="hintBtn">Hint</button>
+                </div>
+
+                <button id="restartBtn" class="hidden restart">🔄 Restart</button>
+
+                <p id="message"></p>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>Upgraded by Gokul </p>
+    </footer>
+
+    <script src="index.js"></script>
+</body>
+</html>
